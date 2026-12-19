@@ -1,0 +1,18 @@
+.azure-caption {
+  position: absolute;
+  z-index: 4;
+  left: 50%;
+  bottom: 18px;
+  transform: translateX(-50%);
+  width: min(620px, 88vw);
+  padding: 12px 18px;
+  background: #171715ed;
+  border: 1px solid #c9ac7444;
+  pointer-events: none;
+}
+.azure-caption strong { color: #d1b581; font-size: 11px; letter-spacing: .12em; }
+.azure-caption p { font-size: 13px; line-height: 1.55; margin: 5px 0 0; }
+@media (max-width: 760px) {
+  .azure-caption { bottom: 12px; width: 90%; max-height: 100px; overflow: auto; pointer-events: auto; }
+  .azure-caption p { font-size: 12px; }
+}

@@ -1,0 +1,22 @@
+node_modules/
+dist/
+.env
+data/
+test-results/
+playwright-report/
+private-character-work/
+backups/
+
+# Deployment: keep only the lightweight public display GLBs in the repo.
+# The 160–710 MB evaluated-CAD alternates stay local for dev inspection.
+public/models/*-verified.glb
+public/models/*-faithful.glb
+public/models/*-instanced.glb
+public/models/*-exact.glb
+public/models/*-full.glb
+
+# Local review renders are not part of the deployed site.
+renders/
+
+node_modules
+.DS_Store

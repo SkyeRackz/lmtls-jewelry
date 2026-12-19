@@ -1,0 +1,47 @@
+[
+  {
+    "id": "queen-1kt",
+    "sourceSha256": "fcfc19db23211cb0d16cfb943f4ea8d2b286b55e1725211bfc0c0780b5962a08",
+    "objects": 2943,
+    "uniqueGeometryGroups": 2943,
+    "bytes": 679913132,
+    "dimensionsMm": [
+      21.908227920532227,
+      11.479999542236328,
+      26.795936584472656
+    ],
+    "decimation": false,
+    "evaluatedModifiers": true,
+    "sourceUnchanged": true
+  },
+  {
+    "id": "queen-2kt",
+    "sourceSha256": "ece3e4e28c8e996e9e01544da05d5929825fe5600936a3fc5f0f5a47477026b2",
+    "objects": 2943,
+    "uniqueGeometryGroups": 2943,
+    "bytes": 679453128,
+    "dimensionsMm": [
+      21.908227920532227,
+      13.47499942779541,
+      27.807204246520996
+    ],
+    "decimation": false,
+    "evaluatedModifiers": true,
+    "sourceUnchanged": true
+  },
+  {
+    "id": "queen-3kt",
+    "sourceSha256": "2c4bf8ca38a9df05ce2c89a81e03cfc3f078225d545cb045612e2a518fc6697a",
+    "objects": 2943,
+    "uniqueGeometryGroups": 2943,
+    "bytes": 679935144,
+    "dimensionsMm": [
+      21.908227920532227,
+      15.399999618530273,
+      28.529540061950684
+    ],
+    "decimation": false,
+    "evaluatedModifiers": true,
+    "sourceUnchanged": true
+  }
+]

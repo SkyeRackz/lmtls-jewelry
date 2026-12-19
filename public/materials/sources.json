@@ -1,0 +1,65 @@
+[
+  {
+    "id": "marble_01",
+    "map": "color",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/marble_01/marble_01_diff_1k.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://polyhaven.com/license"
+  },
+  {
+    "id": "marble_01",
+    "map": "normal",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/marble_01/marble_01_nor_gl_1k.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://polyhaven.com/license"
+  },
+  {
+    "id": "marble_01",
+    "map": "roughness",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/marble_01/marble_01_rough_1k.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://polyhaven.com/license"
+  },
+  {
+    "id": "fabric_leather_01",
+    "map": "color",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/fabric_leather_01/fabric_leather_01_diff_1k.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://polyhaven.com/license"
+  },
+  {
+    "id": "fabric_leather_01",
+    "map": "normal",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/fabric_leather_01/fabric_leather_01_nor_gl_1k.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://polyhaven.com/license"
+  },
+  {
+    "id": "fabric_leather_01",
+    "map": "roughness",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/fabric_leather_01/fabric_leather_01_rough_1k.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://polyhaven.com/license"
+  },
+  {
+    "id": "velour_velvet",
+    "map": "color",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/velour_velvet/velour_velvet_diff_1k.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://polyhaven.com/license"
+  },
+  {
+    "id": "velour_velvet",
+    "map": "normal",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/velour_velvet/velour_velvet_nor_gl_1k.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://polyhaven.com/license"
+  },
+  {
+    "id": "velour_velvet",
+    "map": "roughness",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/velour_velvet/velour_velvet_rough_1k.jpg",
+    "license": "CC0",
+    "licenseUrl": "https://polyhaven.com/license"
+  }
+]

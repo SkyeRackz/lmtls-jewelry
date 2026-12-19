@@ -1,0 +1,77 @@
+[
+  {
+    "id": "queen-1kt",
+    "sourceSha256": "fcfc19db23211cb0d16cfb943f4ea8d2b286b55e1725211bfc0c0780b5962a08",
+    "sourceUnchanged": true,
+    "dimensionsMm": [
+      21.605375289916992,
+      10.777774810791016,
+      26.795936584472656
+    ],
+    "triangles": 12457046,
+    "bytes": 743035080,
+    "decimation": false,
+    "modifiersEvaluated": true,
+    "splitNormalsPreserved": true
+  },
+  {
+    "id": "queen-2kt",
+    "sourceSha256": "ece3e4e28c8e996e9e01544da05d5929825fe5600936a3fc5f0f5a47477026b2",
+    "sourceUnchanged": true,
+    "dimensionsMm": [
+      21.605375289916992,
+      13.47499942779541,
+      27.807205200195312
+    ],
+    "triangles": 12457046,
+    "bytes": 743035080,
+    "decimation": false,
+    "modifiersEvaluated": true,
+    "splitNormalsPreserved": true
+  },
+  {
+    "id": "queen-3kt",
+    "sourceSha256": "2c4bf8ca38a9df05ce2c89a81e03cfc3f078225d545cb045612e2a518fc6697a",
+    "sourceUnchanged": true,
+    "dimensionsMm": [
+      21.605375289916992,
+      15.399999618530273,
+      28.529541015625
+    ],
+    "triangles": 12457046,
+    "bytes": 743035076,
+    "decimation": false,
+    "modifiersEvaluated": true,
+    "splitNormalsPreserved": true
+  },
+  {
+    "id": "queen-4kt",
+    "sourceSha256": "509456961c241d5167dbfe3cae68fbe222584c290a4efbc089e50db252855bc2",
+    "sourceUnchanged": true,
+    "dimensionsMm": [
+      21.605375289916992,
+      16.940000534057617,
+      29.107410430908203
+    ],
+    "triangles": 12457046,
+    "bytes": 743035076,
+    "decimation": false,
+    "modifiersEvaluated": true,
+    "splitNormalsPreserved": true
+  },
+  {
+    "id": "king-1kt",
+    "sourceSha256": "19705fef475882de5c54d278a570048ddffd6bbf1ee77b7f9a8bec367c1bdf08",
+    "sourceUnchanged": true,
+    "dimensionsMm": [
+      24.749963760375977,
+      10.777774810791016,
+      29.620073318481445
+    ],
+    "triangles": 6112728,
+    "bytes": 362136188,
+    "decimation": false,
+    "modifiersEvaluated": true,
+    "splitNormalsPreserved": true
+  }
+]

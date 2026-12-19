@@ -1,0 +1,12 @@
+{
+  "source": "/Users/macbooka12/Documents/ICE QUEEN/lmtls-jewelry/renders/Queen-2kt-full-resolution.blend",
+  "vertices": 6620068,
+  "polygons": 6517465,
+  "bytes": 744243664,
+  "dimensionsMm": [
+    300.0,
+    300.0,
+    27.606342315673828
+  ],
+  "processing": "Evaluated master geometry; joined and uniformly normalized only. No decimation. glTF triangulation and float32 export apply."
+}

@@ -1,0 +1,33 @@
+{
+  "name": "mid_century_lounge_chair",
+  "source": "https://polyhaven.com/a/mid_century_lounge_chair",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://polyhaven.com/license",
+  "files": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/mid_century_lounge_chair/mid_century_lounge_chair_1k.gltf",
+    "md5": "474bed17d25e794f39e60d1748dafcc6",
+    "size": 2884,
+    "include": {
+      "textures/mid_century_lounge_chair_nor_gl_1k.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/mid_century_lounge_chair/mid_century_lounge_chair_nor_gl_1k.jpg",
+        "md5": "2caa258ba4e50a6be6533ac9ff96587e",
+        "size": 648960
+      },
+      "textures/mid_century_lounge_chair_diff_1k.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/mid_century_lounge_chair/mid_century_lounge_chair_diff_1k.jpg",
+        "md5": "7ab2bc1b5ac85a7664a82eedf6c85dde",
+        "size": 627298
+      },
+      "textures/mid_century_lounge_chair_arm_1k.jpg": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/mid_century_lounge_chair/mid_century_lounge_chair_arm_1k.jpg",
+        "md5": "a0a839c4ae18eb06a5ececc72c0e066f",
+        "size": 636493
+      },
+      "mid_century_lounge_chair.bin": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/mid_century_lounge_chair/mid_century_lounge_chair.bin",
+        "md5": "bded2f717792aefe222dca07633b94ce",
+        "size": 171384
+      }
+    }
+  }
+}

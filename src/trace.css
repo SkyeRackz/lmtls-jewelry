@@ -1,0 +1,2 @@
+.trace-notice{position:absolute;top:120px;left:50%;transform:translateX(-50%);z-index:5;max-width:90%;padding:10px 16px;border:1px solid #c9ac7455;background:#141414ed;color:#dcc798;font-size:11px;line-height:1.6;pointer-events:none}
+@media(max-width:760px){.trace-notice{top:98px;font-size:9px;width:90%}.inside .desktop-nav{display:none}.inside .topbar{gap:8px}.inside .topbar>.text-button{font-size:9px}.inside .brand>span{font-size:23px;letter-spacing:4px}}

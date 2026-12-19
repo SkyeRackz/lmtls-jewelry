@@ -1,0 +1,163 @@
+{
+  "backup": "/Users/macbooka12/Documents/ICE QUEEN/lmtls-jewelry/backups/character-replacement-20261012-113447",
+  "existing": [
+    {
+      "file": "alex.glb",
+      "skins": 1,
+      "joints": 163,
+      "animationClips": 0,
+      "morphTargets": 150,
+      "images": 7
+    },
+    {
+      "file": "james.glb",
+      "skins": 1,
+      "joints": 163,
+      "animationClips": 0,
+      "morphTargets": 70,
+      "images": 7
+    },
+    {
+      "file": "kenji.glb",
+      "skins": 1,
+      "joints": 163,
+      "animationClips": 0,
+      "morphTargets": 80,
+      "images": 7
+    },
+    {
+      "file": "consultant.glb",
+      "skins": 1,
+      "joints": 163,
+      "animationClips": 0,
+      "morphTargets": 40,
+      "images": 7
+    },
+    {
+      "file": "imani.glb",
+      "skins": 1,
+      "joints": 163,
+      "animationClips": 0,
+      "morphTargets": 120,
+      "images": 7
+    },
+    {
+      "file": "rafael.glb",
+      "skins": 1,
+      "joints": 163,
+      "animationClips": 0,
+      "morphTargets": 70,
+      "images": 7
+    },
+    {
+      "file": "sofia.glb",
+      "skins": 1,
+      "joints": 163,
+      "animationClips": 0,
+      "morphTargets": 130,
+      "images": 7
+    },
+    {
+      "file": "noor.glb",
+      "skins": 1,
+      "joints": 163,
+      "animationClips": 0,
+      "morphTargets": 70,
+      "images": 7
+    },
+    {
+      "file": "oliver.glb",
+      "skins": 1,
+      "joints": 163,
+      "animationClips": 0,
+      "morphTargets": 100,
+      "images": 7
+    },
+    {
+      "file": "amira.glb",
+      "skins": 1,
+      "joints": 163,
+      "animationClips": 0,
+      "morphTargets": 75,
+      "images": 7
+    },
+    {
+      "file": "mei.glb",
+      "skins": 1,
+      "joints": 163,
+      "animationClips": 0,
+      "morphTargets": 80,
+      "images": 7
+    },
+    {
+      "file": "elena.glb",
+      "skins": 1,
+      "joints": 163,
+      "animationClips": 0,
+      "morphTargets": 120,
+      "images": 7
+    },
+    {
+      "file": "priya.glb",
+      "skins": 1,
+      "joints": 163,
+      "animationClips": 0,
+      "morphTargets": 100,
+      "images": 7
+    }
+  ],
+  "candidates": [
+    {
+      "package": "rp_eric_rigged_001_FBX.zip",
+      "files": [
+        "rp_eric_rigged_001_zup_a.fbx",
+        "rp_eric_rigged_001_zup_t.fbx",
+        "tex/",
+        "tex/rp_eric_rigged_001_dif.jpg",
+        "tex/rp_eric_rigged_001_gloss.jpg",
+        "tex/rp_eric_rigged_001_mask01.jpg",
+        "tex/rp_eric_rigged_001_mask02.jpg",
+        "tex/rp_eric_rigged_001_norm.jpg",
+        "rp_eric_rigged_001_A.jpg",
+        "rp_eric_rigged_001_u3d.fbx",
+        "rp_eric_rigged_001_ue4.fbx",
+        "rp_eric_rigged_001_yup_a.fbx",
+        "rp_eric_rigged_001_yup_t.fbx"
+      ]
+    },
+    {
+      "package": "rp_carla_rigged_001_FBX.zip",
+      "files": [
+        "tex\\rp_carla_rigged_001_dif.jpg",
+        "tex\\rp_carla_rigged_001_gloss.jpg",
+        "tex\\rp_carla_rigged_001_mask01.jpg",
+        "tex\\rp_carla_rigged_001_mask02.jpg",
+        "tex\\rp_carla_rigged_001_norm.jpg",
+        "rp_carla_rigged_001_A.jpg",
+        "rp_carla_rigged_001_yup_a.fbx",
+        "rp_carla_rigged_001_yup_t.fbx",
+        "rp_carla_rigged_001_zup_a.fbx",
+        "rp_carla_rigged_001_zup_t.fbx",
+        "rp_carla_rigged_001_u3d.fbx",
+        "rp_carla_rigged_001_ue4.fbx"
+      ]
+    },
+    {
+      "package": "rp_claudia_rigged_002_FBX.zip",
+      "files": [
+        "tex\\rp_claudia_rigged_002_dif.jpg",
+        "tex\\rp_claudia_rigged_002_gloss.jpg",
+        "tex\\rp_claudia_rigged_002_mask01.jpg",
+        "tex\\rp_claudia_rigged_002_mask02.jpg",
+        "tex\\rp_claudia_rigged_002_norm.jpg",
+        "rp_claudia_rigged_002_A.jpg",
+        "rp_claudia_rigged_002_yup_a.fbx",
+        "rp_claudia_rigged_002_yup_t.fbx",
+        "rp_claudia_rigged_002_zup_a.fbx",
+        "rp_claudia_rigged_002_zup_t.fbx",
+        "rp_claudia_rigged_002_u3d.fbx",
+        "rp_claudia_rigged_002_ue4.fbx"
+      ]
+    }
+  ]
+}
