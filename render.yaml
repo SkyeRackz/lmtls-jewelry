@@ -11,5 +11,7 @@ services:
         value: production
       - key: NODE_VERSION
         value: 22.13.0
+      - key: BIND_HOST
+        value: 0.0.0.0
       - key: ADMIN_TOKEN
         generateValue: true
