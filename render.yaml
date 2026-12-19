@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: lmtls-jewelry
+    name: lmtls-atelier
     runtime: node
     plan: free
     buildCommand: npm ci && npm run build
